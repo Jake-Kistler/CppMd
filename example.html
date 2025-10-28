@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>example.cppmd</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>hljs.highlightAll();</script>
+<style>
+body {
+  font-family: 'Consolas', 'Courier New', monospace;
+  margin: 40px;
+  background-color: #fdfdfd;
+  color: #222;
+  line-height: 1.5;
+}
+pre {
+  background: #f4f4f4;
+  padding: 10px;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+h1, h2, h3 {
+  font-family: 'Segoe UI', sans-serif;
+}
+</style>
+</head>
+<body>
+<h1>Demo: Literate C++</h1>
+<p>This is a quick test.</p>
+<pre class="codehilite"><code class="language-cpp">#include &lt;iostream&gt;
+int main() 
+{
+    std::cout &lt;&lt; &quot;Hello from C++!&quot; &lt;&lt; std::endl;
+    std::cout &lt;&lt; 2 + 2 &lt;&lt; std::endl;
+}
+</code></pre>
+
+<p><strong>Output:</strong></p>
+<pre>Hello from C++!
+4</pre>
+<p>`</p>
+<p>Here is another code block</p>
+<pre class="codehilite"><code class="language-cpp">#include &lt;iostream&gt;
+int main() 
+{
+    for (int i = 0; i &lt; 3; ++i)
+        std::cout &lt;&lt; &quot;i = &quot; &lt;&lt; i &lt;&lt; std::endl;
+}
+</code></pre>
+
+<p><strong>Output:</strong></p>
+<pre>i = 0
+i = 1
+i = 2</pre>
+<p>`</p>
+</body>
+</html>
